@@ -1,0 +1,11 @@
+[package]
+name = "sigmaos-i3"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "SigmaOS component: SigmaOS-i3"
+[[bin]]
+name = "sigmaos-i3"
+path = "src/main.rs"
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
