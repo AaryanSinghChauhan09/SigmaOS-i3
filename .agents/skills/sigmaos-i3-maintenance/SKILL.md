@@ -1,6 +1,6 @@
 ---
 name: sigmaos-i3-maintenance
-description: Maintain SigmaOS-i3 (system): SigmaOS integration for i3 window manager: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-i3 (system): SigmaOS integration for i3 window manager: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-i3 Maintenance & Parity Skill
