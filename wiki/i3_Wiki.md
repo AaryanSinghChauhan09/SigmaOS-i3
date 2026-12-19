@@ -1,50 +1,32 @@
-# SigmaOS-SigmaOS-i3 Component Wiki
+# SigmaOS-i3 Component Wiki
 
-## Overview
-SigmaOS-SigmaOS-i3 provides No GitHub description is set; component scope remains unclassified. for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+SigmaOS integration for i3 window manager: package management, config deployment, and CLI helpers
 
-## Principles
-- Single Responsibility
-- SigmaOS-i3 Abstraction
-- Fail-Fast on SigmaOS-i3 Initialization Errors
-- Deterministic SigmaOS-i3 Setup
-- Clear Abstraction Over SigmaOS-i3 APIs
-- Composition over Inheritance for SigmaOS-i3 extensions
+## Component contract
 
-## Architecture
-SigmaOS-SigmaOS-i3 follows a SigmaOS-i3 pattern:
-- **SigmaOS-i3 Core**: Provides SigmaOS-i3 support, SigmaOS-i3 management, and SigmaOS-i3 tracking
-- **Management**: Supports SigmaOS-i3 management, SigmaOS-i3 configuration, and SigmaOS-i3 lifecycle
-- **Tracking**: Supports SigmaOS-i3 status, SigmaOS-i3 tracking, and SigmaOS-i3 lifecycle
-- **Error Handling**: Fail-fast on invalid SigmaOS-i3 configurations or unsupported SigmaOS-i3 types
+- **Provides:** app-manager:i3
+- **Maturity:** Implemented
+- **Language:** shell
 
-## API
-The component provides the following public APIs:
--  - Manage a SigmaOS-i3 by given configuration
--  - Register a SigmaOS-i3 by given name
--  - Get SigmaOS-i3 status and SigmaOS-i3 availability
--  - Track SigmaOS-i3 management and SigmaOS-i3 tracking
-- Error types for SigmaOS-i3 failure scenarios or unsupported SigmaOS-i3 types
+## Engineering principles
 
-## Test Structure (Arrange-Act-ASSERT)
-All tests follow the AAA pattern:
-1. **Arrange**: Set up test environment with specific SigmaOS-i3 configuration
-2. **Act**: Execute the code under test (SigmaOS-i3 init, SigmaOS-i3 management)
-3. **Assert**: Verify the expected SigmaOS-i3 results
+SigmaOS components follow fleet-wide rules: single responsibility,
+fail-fast errors, secure defaults, SOLID/GRASP, DRY/KISS/YAGNI,
+AAA + FIRST testing, SigmaOS identity only, GPL-3.0-or-later, and
+`#![forbid(unsafe_code)]` outside kernel/driver modules.
 
-Example:
+## Development & verification
 
+- Run the build/test/lint gates documented in `AGENTS.md` and `README.md`
+  before committing (e.g. `cargo build`, `cargo test`,
+  `cargo clippy -- -D warnings`, `cargo fmt --check` for Rust crates).
+- Agents must read `.agents/skills/sigmaos-i3-maintenance/SKILL.md` before changing code, tests, manifests, or docs.
 
-## Development
-- Follows Rust best practices with 
-- SigmaOS-i3 initialization is best-effort; gracefully degrades on unsupported configurations
-- Comprehensive error types for all SigmaOS-i3 failure scenarios
-- Unit tests provided for SigmaOS-i3 management and configuration
-- Integration tests for full SigmaOS-i3 system with actual SigmaOS-i3 integration
+## See Also
 
-## TODO
-- Add support for additional SigmaOS-i3 types
-- Expand SigmaOS-i3 capabilities (SigmaOS-i3 features, SigmaOS-i3 configurations, SigmaOS-i3 tracking)
-- Add lifecycle features (SigmaOS-i3 tracking, SigmaOS-i3 lifecycle, SigmaOS-i3 propagation)
-- Create integration tests with actual SigmaOS-i3 systems and SigmaOS-i3 integration
-- Implement SigmaOS-i3 persistence and SigmaOS-i3 state management
+- [Home](Home.md)
+- [SigmaOS connector](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet registry and hub
+
+---
+
+*This page summarizes registry metadata; implementation status is established from the component repository's source, CI, and release evidence.*
