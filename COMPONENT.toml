@@ -14,3 +14,7 @@ depends_on = []
 status = "Implemented"
 test_evidence = "test.sh: syntax + metadata + isolated-HOME lifecycle checks"
 next_mestone = "Per-app config polish"
+
+[swap]
+category = "window-manager"
+variant = "SigmaOS-i3"
