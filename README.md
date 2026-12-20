@@ -1,6 +1,6 @@
 # SigmaOS-i3
 
-No GitHub description is set; component scope remains unclassified.
+SigmaOS integration for i3 window manager: package management, config deployment, and CLI helpers.
 
 - **Category:** Window Manager
 - **Engine:** window_manager
