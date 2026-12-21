@@ -1,40 +1,20 @@
-# SigmaOS-i3 Component Wiki
+# SigmaOS-i3
+
+SigmaOS integration for i3 window manager: package management, config deployment, and CLI helpers.
 
 ## Overview
-SigmaOS-i3 provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
 
-## Principles
-- **Single Responsibility**: Each component has a single well-defined purpose
-- **SigmaOS-i3 Abstraction**: Clear abstraction over the component's APIs and functionality
-- **Fail-Fast on SigmaOS-i3 Initialization Errors**: Fail-fast principle for initialization errors
-- **Deterministic SigmaOS-i3 Setup**: Deterministic initialization and configuration
-- **Clear Abstraction Over SigmaOS-i3 APIs**: Well-defined, clear APIs
-- **Composition over Inheritance for SigmaOS-i3 extensions**: Use composition patterns for extensions
+`SigmaOS-i3` is a SigmaOS component repository. It follows the fleet-wide
+engineering principles: single responsibility, fail-fast errors, secure
+defaults, and SigmaOS identity only.
 
-## Architecture
-SigmaOS-i3 follows a SigmaOS-i3 pattern:
-- **SigmaOS-i3 Core**: Provides SigmaOS-i3 support, SigmaOS-i3 management, and SigmaOS-i3 tracking
-- **Management**: Supports SigmaOS-i3 management, SigmaOS-i3 configuration, and SigmaOS-i3 lifecycle
-- **Tracking**: Supports SigmaOS-i3 status, SigmaOS-i3 tracking, and SigmaOS-i3 lifecycle
-- **Error Handling**: Fail-fast on invalid SigmaOS-i3 configurations or unsupported SigmaOS-i3 types
+## Component Contract
 
-## API
-The component provides the following public APIs:
-- Manage a SigmaOS-i3 by given configuration
-- Register a SigmaOS-i3 by given name
-- Get SigmaOS-i3 status and SigmaOS-i3 availability
-- Track SigmaOS-i3 management and SigmaOS-i3 tracking
-- Error types for SigmaOS-i3 failure scenarios or unsupported SigmaOS-i3 types
+See `COMPONENT.toml` for the machine-readable contract (`provides`,
+`depends_on`, maturity). See `AGENTS.md` for agent/contributor rules.
+See `STATUS.md` for current state and next steps.
 
-## Test Structure (Arrange-Act-ASSERT)
-All tests follow the AAA pattern:
-1. **Arrange**: Set up test environment with specific SigmaOS-i3 configuration
-2. **Act**: Execute the code under test (SigmaOS-i3 init, SigmaOS-i3 management)
-3. **Assert**: Verify the expected SigmaOS-i3 results
+## See Also
 
-## Development
-- Follows best practices with clear abstraction boundaries
-- SigmaOS-i3 initialization is best-effort; gracefully degrades on unsupported configurations
-- Comprehensive error types for all SigmaOS-i3 failure scenarios
-- Unit tests provided for SigmaOS-i3 management and configuration
-- Integration tests for full SigmaOS-i3 system with actual SigmaOS-i3 integration
+- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector and registry
+- [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet tooling and registry source
