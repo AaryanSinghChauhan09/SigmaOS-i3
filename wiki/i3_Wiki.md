@@ -4,7 +4,7 @@ SigmaOS integration for i3 window manager: package management, config deployment
 
 ## Component contract
 
-- **Provides:** app-manager:i3
+- **Provides:** `app-manager:i3`
 - **Maturity:** Implemented
 - **Language:** shell
 
