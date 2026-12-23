@@ -3,7 +3,7 @@
 - **Description:** SigmaOS integration for i3 window manager: package management, config deployment, and CLI helpers.
 - **Language:** shell · **Maturity:** Implemented
 - **Implementation:** Rust crate — 1 source file(s), ~50 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `app-manager:i3`
 
 ## Test evidence
