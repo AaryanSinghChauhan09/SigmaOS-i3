@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS integration for i3 window manager: package management, config deployment, and CLI helpers.
+- **Description:** Integration for i3 window manager: package management, config deployment, and CLI helpers.
 - **Working State:** **Implemented (Tests Missing/Unverified)**
 - **Component Metadata:** Name `SigmaOS-i3` · Version `0.1.0` · Kind `window_manager` · Category `Window Manager`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

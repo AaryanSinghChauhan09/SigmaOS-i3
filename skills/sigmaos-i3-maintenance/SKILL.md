@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-i3` code, tests, manifests, or docume
 |-------|-------|
 | **Name** | `SigmaOS-i3` |
 | **Kebab** | `i3` |
-| **Description** | SigmaOS integration for i3 window manager: package management, config deployment, and CLI helpers. |
+| **Description** | Integration for i3 window manager: package management, config deployment, and CLI helpers. |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

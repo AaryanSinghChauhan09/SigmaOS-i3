@@ -1,10 +1,10 @@
 # SigmaOS-i3
 
-SigmaOS integration for i3 window manager: package management, config deployment, and CLI helpers.
+Integration for i3 window manager: package management, config deployment, and CLI helpers.
 
 ## Overview
 
-`SigmaOS-i3` — SigmaOS integration for i3 window manager: package management, config deployment, and CLI helpers. It follows the fleet-wide
+`SigmaOS-i3` — Integration for i3 window manager: package management, config deployment, and CLI helpers. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, and SigmaOS identity only.
 
