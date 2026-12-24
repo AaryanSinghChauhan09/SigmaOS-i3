@@ -1,6 +1,6 @@
 ---
 name: sigmaos-debian-mint-parity
-description: Debian trixie and Linux Mint parity rules for SigmaOS-i3 (system, Rust).
+description: Debian trixie and Linux Mint parity rules for SigmaOS-i3 (system, Shell).
 ---
 
 # SigmaOS-i3 — Debian & Linux Mint Parity Skill
